@@ -1,0 +1,25 @@
+<view class="page poster-page">
+  <view class="header">
+    <view class="eyebrow">✦ 分享海报</view>
+    <view class="title">生成你的掌心身份卡</view>
+    <view class="subtitle">保存图片后可分享到朋友圈、社群或作品演示里。</view>
+  </view>
+
+  <view class="poster-shell">
+    <canvas
+      id="posterCanvas"
+      type="2d"
+      class="poster-canvas"
+      style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;"
+    ></canvas>
+  </view>
+
+  <button class="primary-button" bindtap="savePoster">保存海报</button>
+  <button class="secondary-button" bindtap="redrawPoster">重新生成预览</button>
+  <button class="secondary-button" bindtap="copyText">复制分享文案</button>
+  <button class="secondary-button" bindtap="backReport">返回报告</button>
+
+  <view class="disclaimer">
+    海报内容仅用于娱乐和自我观察，不构成医学、心理、法律、财务或人生决策建议。
+  </view>
+</view>

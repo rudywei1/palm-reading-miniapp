@@ -1,0 +1,12 @@
+<view class="page analyzing">
+  <view class="scanner">
+    <view class="pulse">✦</view>
+  </view>
+  <view class="title">{{title}}</view>
+  <view class="subtitle">{{subtitle}}</view>
+  <view class="steps">
+    <view class="step {{stage >= 1 ? 'active' : ''}}">识别手掌图片</view>
+    <view class="step {{stage >= 2 ? 'active' : ''}}">读取掌型与主线</view>
+    <view class="step {{stage >= 3 ? 'active' : ''}}">生成趣味报告</view>
+  </view>
+</view>

@@ -1,0 +1,25 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/upload/upload",
+    "pages/analyzing/analyzing",
+    "pages/report/report",
+    "pages/poster/poster",
+    "pages/history/history",
+    "pages/settings/settings",
+    "pages/about/about"
+  ],
+  "window": {
+    "navigationBarTitleText": "掌心人格",
+    "navigationBarBackgroundColor": "#1E1B4B",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#1E1B4B"
+  },
+  "permission": {
+    "scope.writePhotosAlbum": {
+      "desc": "用于保存掌心人格分享海报到相册"
+    }
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

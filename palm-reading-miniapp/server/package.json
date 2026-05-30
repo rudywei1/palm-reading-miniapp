@@ -1,0 +1,14 @@
+{
+  "name": "palmvibe-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PalmVibe local mock analysis server without external dependencies.",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js",
+    "smoke": "node smoke-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

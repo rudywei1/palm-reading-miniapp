@@ -1,0 +1,33 @@
+<view class="page upload">
+  <view class="header">
+    <view class="eyebrow">✦ 掌心采集</view>
+    <view class="title">上传掌心照片</view>
+    <view class="subtitle">建议选择光线充足、掌心朝向镜头、掌纹清晰的照片。</view>
+  </view>
+
+  <view class="preview" bindtap="chooseImage">
+    <image wx:if="{{imagePath}}" src="{{imagePath}}" mode="aspectFit"></image>
+    <view wx:else class="empty-preview">
+      <view class="preview-icon">☽</view>
+      <view>点击选择或拍摄手掌照片</view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="section-title">选择手别</view>
+    <view class="side-switch">
+      <view class="side {{handSide === 'left' ? 'active' : ''}}" data-side="left" bindtap="selectSide">左手</view>
+      <view class="side {{handSide === 'right' ? 'active' : ''}}" data-side="right" bindtap="selectSide">右手</view>
+      <view class="side {{handSide === 'unknown' ? 'active' : ''}}" data-side="unknown" bindtap="selectSide">不确定</view>
+    </view>
+  </view>
+
+  <view class="tips">
+    <view>拍摄建议</view>
+    <text>✧ 手掌摊平，避免手指遮挡掌纹。</text>
+    <text>✧ 图片里只保留一只手，背景尽量简单。</text>
+    <text>✧ 不要上传包含人脸或身份证件的图片。</text>
+  </view>
+
+  <button class="primary-button" bindtap="startAnalyze" disabled="{{!imagePath}}">生成报告</button>
+</view>

@@ -1,0 +1,76 @@
+page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #581c87 100%);
+  color: #f8f4ff;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+
+button {
+  border-radius: 12px;
+  border: 0;
+}
+
+button[disabled] {
+  opacity: 0.45;
+}
+
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 32rpx;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(245, 158, 11, 0.18) 0%, rgba(245, 158, 11, 0) 28%),
+    radial-gradient(circle at 88% 18%, rgba(139, 92, 246, 0.30) 0%, rgba(139, 92, 246, 0) 30%),
+    linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #581c87 100%);
+}
+
+.primary-button {
+  height: 96rpx;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 52%, #f59e0b 140%);
+  color: #fff;
+  font-size: 32rpx;
+  font-weight: 800;
+  line-height: 96rpx;
+  box-shadow: 0 16rpx 44rpx rgba(139, 92, 246, 0.36);
+}
+
+.secondary-button {
+  height: 88rpx;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #f8f4ff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 30rpx;
+  line-height: 88rpx;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.muted {
+  color: rgba(248, 244, 255, 0.64);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48rpx;
+  padding: 0 20rpx;
+  margin: 0 12rpx 12rpx 0;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.14);
+  color: #ffe8b2;
+  border: 1px solid rgba(245, 158, 11, 0.34);
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  padding: 28rpx;
+  box-shadow: 0 18rpx 50rpx rgba(15, 8, 42, 0.22);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}

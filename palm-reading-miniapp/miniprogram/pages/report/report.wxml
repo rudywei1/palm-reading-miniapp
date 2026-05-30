@@ -1,0 +1,42 @@
+<view class="page report">
+  <view class="identity-card">
+    <view class="halo">✦</view>
+    <view class="eyebrow">你的掌心人格原型</view>
+    <view class="title">{{report.title}}</view>
+    <view class="tags">
+      <text wx:for="{{report.keywords}}" wx:key="*this" class="tag">{{item}}</text>
+    </view>
+    <view class="desc">{{report.summary}}</view>
+  </view>
+
+  <view class="panel quality" wx:if="{{report.quality}}">
+    <view class="quality-score">{{report.quality.quality_score || 0}}</view>
+    <view>
+      <view class="quality-title">图片质量分</view>
+      <view class="quality-text">{{report.quality.suggestion}}</view>
+    </view>
+  </view>
+
+  <view wx:for="{{report.sections}}" wx:key="title" class="panel section">
+    <view class="section-head">
+      <text wx:if="{{item.title === '掌型气质'}}" class="section-icon">🖐️</text>
+      <text wx:elif="{{item.title === '思考方式'}}" class="section-icon">🧠</text>
+      <text wx:elif="{{item.title === '情绪与关系'}}" class="section-icon">💫</text>
+      <text wx:elif="{{item.title === '行动节奏'}}" class="section-icon">🌙</text>
+      <text wx:elif="{{item.title === '事业倾向'}}" class="section-icon">⭐</text>
+      <text wx:else class="section-icon">✦</text>
+      <view class="section-title">{{item.title}}</view>
+    </view>
+    <view class="feature">{{item.feature}}</view>
+    <view class="text">{{item.interpretation}}</view>
+    <view class="advice">{{item.advice}}</view>
+  </view>
+
+  <button class="primary-button" bindtap="shareReport">生成分享海报</button>
+  <button class="secondary-button" bindtap="goHistory">查看历史</button>
+  <button class="secondary-button" bindtap="backHome">返回首页</button>
+
+  <view class="disclaimer">
+    本报告仅用于娱乐和自我观察，不构成医学、心理、法律、财务或人生决策建议。
+  </view>
+</view>

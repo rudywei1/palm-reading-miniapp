@@ -1,0 +1,21 @@
+<view class="page history">
+  <view class="title">历史报告</view>
+  <view class="subtitle">最近生成的掌心人格报告会保存在本机，可在隐私与数据页清空。</view>
+
+  <view wx:if="{{reports.length === 0}}" class="empty">
+    <view class="empty-icon">☽</view>
+    <view>还没有报告，先去上传一张手掌照片。</view>
+  </view>
+
+  <view wx:for="{{reports}}" wx:key="report_id" class="panel item" data-index="{{index}}" bindtap="openReport">
+    <view class="item-head">
+      <view class="item-icon">✦</view>
+      <view class="item-title">{{item.title}}</view>
+      <view class="delete" data-id="{{item.report_id}}" catchtap="deleteItem">删除</view>
+    </view>
+    <view class="item-time">{{item.created_at}}</view>
+    <view class="item-tags">
+      <text wx:for="{{item.keywords}}" wx:key="*this" class="tag">{{item}}</text>
+    </view>
+  </view>
+</view>

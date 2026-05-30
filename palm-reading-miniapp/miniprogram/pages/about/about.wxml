@@ -1,0 +1,25 @@
+<view class="page about">
+  <view class="eyebrow">PalmVibe · V0.5</view>
+  <view class="title">项目说明</view>
+  <view class="subtitle">这是一个用于作品展示的微信小程序原型，重点体现 AI 产品从 0 到 1 的完整交付链路。</view>
+
+  <view class="panel">
+    <view class="section-title">当前能力</view>
+    <view class="row">手掌照片上传与分析流程</view>
+    <view class="row">手相趣味报告生成</view>
+    <view class="row">历史记录、本地删除与隐私管理</view>
+    <view class="row">750x1100 分享海报生成与保存</view>
+    <view class="row">OpenAI-compatible 多模态接口预留</view>
+  </view>
+
+  <view class="panel">
+    <view class="section-title">安全边界</view>
+    <view class="text">产品定位为传统文化娱乐与自我观察，不输出寿命、疾病、灾祸、婚姻结局、财富结果等确定性预测。</view>
+  </view>
+
+  <view class="panel">
+    <view class="section-title">演示建议</view>
+    <view class="text">可以先点首页“快速查看演示报告”，再进入分享海报页保存海报，完整展示前端、后端、报告与分享闭环。</view>
+  </view>
+</view>
+

@@ -1,0 +1,149 @@
+.report {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.identity-card {
+  position: relative;
+  margin-top: 36rpx;
+  padding: 42rpx 34rpx 36rpx;
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 80% 12%, rgba(245, 158, 11, 0.20), rgba(245, 158, 11, 0) 34%),
+    rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(245, 158, 11, 0.26);
+  box-shadow: 0 0 70rpx rgba(139, 92, 246, 0.32), 0 22rpx 60rpx rgba(15, 8, 42, 0.30);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.halo {
+  position: absolute;
+  right: 32rpx;
+  top: 30rpx;
+  width: 86rpx;
+  height: 86rpx;
+  border-radius: 50%;
+  border: 1px solid rgba(245, 158, 11, 0.34);
+  color: #f5c56f;
+  text-align: center;
+  line-height: 86rpx;
+  font-size: 42rpx;
+  box-shadow: 0 0 46rpx rgba(245, 158, 11, 0.22);
+}
+
+.eyebrow {
+  color: #f5c56f;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.title {
+  margin-top: 12rpx;
+  font-size: 58rpx;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 0 34rpx rgba(139, 92, 246, 0.56);
+  padding-right: 108rpx;
+  line-height: 1.15;
+}
+
+.tags {
+  margin-top: 24rpx;
+}
+
+.desc {
+  margin-top: 16rpx;
+  color: rgba(248, 244, 255, 0.78);
+  font-size: 30rpx;
+  line-height: 1.65;
+}
+
+.quality {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.quality-score {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8b5cf6, #f59e0b);
+  color: #fff;
+  text-align: center;
+  line-height: 96rpx;
+  font-size: 34rpx;
+  font-weight: 800;
+  box-shadow: 0 0 34rpx rgba(245, 158, 11, 0.22);
+}
+
+.quality-title {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #fff;
+}
+
+.quality-text {
+  margin-top: 8rpx;
+  color: rgba(248, 244, 255, 0.66);
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.section {
+  border-radius: 18px;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.section-icon {
+  width: 58rpx;
+  height: 58rpx;
+  border-radius: 16rpx;
+  background: rgba(245, 158, 11, 0.14);
+  text-align: center;
+  line-height: 58rpx;
+  font-size: 30rpx;
+}
+
+.section-title {
+  font-size: 34rpx;
+  font-weight: 800;
+  color: #fff;
+}
+
+.feature {
+  margin-top: 16rpx;
+  color: #f5c56f;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.text,
+.advice {
+  margin-top: 12rpx;
+  color: rgba(248, 244, 255, 0.76);
+  font-size: 28rpx;
+  line-height: 1.7;
+}
+
+.advice {
+  padding-top: 14rpx;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  color: rgba(255, 232, 178, 0.92);
+}
+
+.disclaimer {
+  padding: 10rpx 8rpx 34rpx;
+  color: rgba(248, 244, 255, 0.42);
+  font-size: 24rpx;
+  line-height: 1.6;
+  text-align: center;
+}

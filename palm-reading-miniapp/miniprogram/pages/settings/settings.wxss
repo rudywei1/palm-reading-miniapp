@@ -1,0 +1,62 @@
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.title {
+  padding-top: 36rpx;
+  font-size: 48rpx;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 0 28rpx rgba(139, 92, 246, 0.42);
+}
+
+.subtitle {
+  color: rgba(248, 244, 255, 0.72);
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+.section-title {
+  margin-bottom: 16rpx;
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #fff;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18rpx 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  color: rgba(248, 244, 255, 0.76);
+  font-size: 28rpx;
+}
+
+.row:first-of-type {
+  border-top: 0;
+}
+
+.state {
+  color: #f5c56f;
+  font-weight: 700;
+}
+
+.text {
+  margin-top: 12rpx;
+  color: rgba(248, 244, 255, 0.72);
+  font-size: 28rpx;
+  line-height: 1.7;
+}
+
+.danger-button {
+  height: 88rpx;
+  border-radius: 12px;
+  background: rgba(180, 35, 24, 0.14);
+  color: #ffc9c2;
+  border: 1px solid rgba(255, 120, 106, 0.34);
+  font-size: 30rpx;
+  line-height: 88rpx;
+}

@@ -1,0 +1,45 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.eyebrow {
+  padding-top: 36rpx;
+  color: #f5c56f;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.title {
+  color: #fff;
+  font-size: 48rpx;
+  font-weight: 800;
+  text-shadow: 0 0 28rpx rgba(139, 92, 246, 0.42);
+}
+
+.subtitle,
+.text {
+  color: rgba(248, 244, 255, 0.72);
+  font-size: 28rpx;
+  line-height: 1.7;
+}
+
+.section-title {
+  margin-bottom: 16rpx;
+  color: #fff;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.row {
+  padding: 18rpx 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  color: rgba(248, 244, 255, 0.78);
+  font-size: 28rpx;
+}
+
+.row:first-of-type {
+  border-top: 0;
+}
+

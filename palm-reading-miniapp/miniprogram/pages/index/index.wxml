@@ -1,0 +1,26 @@
+<view class="page home">
+  <view class="hero">
+    <view class="orbit">✦</view>
+    <view class="eyebrow">PalmVibe · 掌心观察室</view>
+    <view class="title">掌心人格</view>
+    <view class="subtitle">上传一张手掌照片，从传统手相视角生成你的性格画像、优势标签和行动建议。</view>
+  </view>
+
+  <view class="panel feature-panel">
+    <view class="feature-title">本次解读包含</view>
+    <view class="feature-row"><text>☾</text>手掌照片上传</view>
+    <view class="feature-row"><text>✧</text>AI 结构化特征识别</view>
+    <view class="feature-row"><text>◈</text>趣味报告生成</view>
+    <view class="feature-row"><text>✦</text>本地历史记录</view>
+  </view>
+
+  <button class="primary-button start" bindtap="goUpload">开始看手相</button>
+  <button class="secondary-button" bindtap="goDemoReport">快速查看演示报告</button>
+  <button class="secondary-button" bindtap="goHistory">查看历史</button>
+  <button class="secondary-button" bindtap="goSettings">隐私与数据</button>
+  <button class="secondary-button" bindtap="goAbout">项目说明</button>
+
+  <view class="notice">
+    本产品基于传统手相文化生成趣味解读，仅用于娱乐和自我观察，不构成医学、心理、法律、财务或人生决策建议。
+  </view>
+</view>

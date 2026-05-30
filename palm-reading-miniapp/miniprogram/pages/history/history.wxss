@@ -1,0 +1,83 @@
+.title {
+  padding-top: 36rpx;
+  font-size: 48rpx;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 0 28rpx rgba(139, 92, 246, 0.42);
+}
+
+.subtitle {
+  margin-top: 14rpx;
+  color: rgba(248, 244, 255, 0.72);
+  font-size: 26rpx;
+  line-height: 1.6;
+}
+
+.empty {
+  margin-top: 48rpx;
+  padding: 48rpx 24rpx;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(248, 244, 255, 0.72);
+  text-align: center;
+  font-size: 28rpx;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.empty-icon {
+  margin-bottom: 16rpx;
+  color: #f5c56f;
+  font-size: 60rpx;
+}
+
+.item {
+  margin-top: 24rpx;
+}
+
+.item-head {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.item-icon {
+  width: 54rpx;
+  height: 54rpx;
+  border-radius: 14rpx;
+  background: rgba(245, 158, 11, 0.14);
+  color: #f5c56f;
+  text-align: center;
+  line-height: 54rpx;
+  font-size: 28rpx;
+}
+
+.item-title {
+  flex: 1;
+  font-size: 32rpx;
+  font-weight: 800;
+  color: #fff;
+}
+
+.delete {
+  min-width: 82rpx;
+  height: 48rpx;
+  border-radius: 999px;
+  background: rgba(249, 115, 22, 0.14);
+  border: 1px solid rgba(249, 115, 22, 0.34);
+  color: #fed7aa;
+  text-align: center;
+  line-height: 48rpx;
+  font-size: 22rpx;
+}
+
+.item-time {
+  margin-top: 14rpx;
+  color: rgba(248, 244, 255, 0.46);
+  font-size: 22rpx;
+}
+
+.item-tags {
+  margin-top: 18rpx;
+}

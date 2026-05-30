@@ -1,0 +1,59 @@
+.poster-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.header {
+  padding-top: 36rpx;
+}
+
+.eyebrow {
+  color: #f5c56f;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.title {
+  margin-top: 12rpx;
+  color: #fff;
+  font-size: 44rpx;
+  font-weight: 800;
+  line-height: 1.2;
+  text-shadow: 0 0 28rpx rgba(139, 92, 246, 0.42);
+}
+
+.subtitle {
+  margin-top: 14rpx;
+  color: rgba(248, 244, 255, 0.70);
+  font-size: 26rpx;
+  line-height: 1.6;
+}
+
+.poster-shell {
+  width: 100%;
+  padding: 20rpx;
+  box-sizing: border-box;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 18rpx 50rpx rgba(15, 8, 42, 0.24);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.poster-canvas {
+  display: block;
+  margin: 0 auto;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #1e1b4b;
+}
+
+.disclaimer {
+  padding: 8rpx 8rpx 30rpx;
+  color: rgba(248, 244, 255, 0.42);
+  font-size: 24rpx;
+  line-height: 1.6;
+  text-align: center;
+}
